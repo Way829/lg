@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<laptops>
+  <laptop id="sample_1">
+    <name>Lenovo IdeaPad Slim 3</name>
+    <brand>Lenovo</brand>
+    <price>27000</price>
+    <cpuBrand>Intel</cpuBrand>
+    <cpuSeries>i3</cpuSeries>
+    <cpuModel>i3-1215U</cpuModel>
+    <gpuType>Integrated</gpuType>
+    <gpuModel>Intel Iris Xe</gpuModel>
+    <ram>8</ram>
+    <storage>256</storage>
+    <displayType>IPS</displayType>
+    <resolution>1920x1080 (FHD)</resolution>
+    <refreshRate>60</refreshRate>
+    <screenSize>15.6</screenSize>
+    <battery>High</battery>
+    <build>Plastic</build>
+    <weight>1.65</weight>
+    <os>Windows</os>
+    <aiReady>False</aiReady>
+    <ports>Basic</ports>
+    <connectivity>WiFi 5</connectivity>
+    <tags>
+      <tag>Study</tag>
+      <tag>Office</tag>
+    </tags>
+  </laptop>
+  <laptop id="sample_2">
+    <name>ASUS VivoBook 15</name>
+    <brand>ASUS</brand>
+    <price>31000</price>
+    <cpuBrand>Ryzen</cpuBrand>
+    <cpuSeries>R5</cpuSeries>
+    <cpuModel>Ryzen 5 5500U</cpuModel>
+    <gpuType>Integrated</gpuType>
+    <gpuModel>AMD Radeon</gpuModel>
+    <ram>8</ram>
+    <storage>256</storage>
+    <displayType>IPS</displayType>
+    <resolution>1920x1080 (FHD)</resolution>
+    <refreshRate>60</refreshRate>
+    <screenSize>15.6</screenSize>
+    <battery>High</battery>
+    <build>Plastic</build>
+    <weight>1.8</weight>
+    <os>Windows</os>
+    <aiReady>False</aiReady>
+    <ports>Basic</ports>
+    <connectivity>WiFi 5</connectivity>
+    <tags>
+      <tag>Study</tag>
+      <tag>Office</tag>
+    </tags>
+  </laptop>
+  <laptop id="sample_3">
+    <name>Dell Inspiron 15</name>
+    <brand>Dell</brand>
+    <price>38000</price>
+    <cpuBrand>Ryzen</cpuBrand>
+    <cpuSeries>R5</cpuSeries>
+    <cpuModel>Ryzen 5 7535U</cpuModel>
+    <gpuType>Integrated</gpuType>
+    <gpuModel>AMD Radeon</gpuModel>
+    <ram>8</ram>
+    <storage>512</storage>
+    <displayType>IPS</displayType>
+    <resolution>1920x1080 (FHD)</resolution>
+    <refreshRate>60</refreshRate>
+    <screenSize>15.6</screenSize>
+    <battery>High</battery>
+    <build>Plastic</build>
+    <weight>1.75</weight>
+    <os>Windows</os>
+    <aiReady>False</aiReady>
+    <ports>USB-C</ports>
+    <connectivity>WiFi 6</connectivity>
+    <tags>
+      <tag>Study</tag>
+      <tag>Office</tag>
+      <tag>Coding</tag>
+    </tags>
+  </laptop>
+  <laptop id="sample_4">
+    <name>HP Pavilion 15</name>
+    <brand>HP</brand>
+    <price>43000</price>
+    <cpuBrand>Intel</cpuBrand>
+    <cpuSeries>i5</cpuSeries>
+    <cpuModel>i5-12450H</cpuModel>
+    <gpuType>Integrated</gpuType>
+    <gpuModel>Intel Iris Xe</gpuModel>
+    <ram>16</ram>
+    <storage>512</storage>
+    <displayType>IPS</displayType>
+    <resolution>1920x1080 (FHD)</resolution>
+    <refreshRate>60</refreshRate>
+    <screenSize>15.6</screenSize>
+    <battery>Medium</battery>
+    <build>Plastic</build>
+    <weight>1.75</weight>
+    <os>Windows</os>
+    <aiReady>False</aiReady>
+    <ports>USB-C</ports>
+    <connectivity>WiFi 6</connectivity>
+    <tags>
+      <tag>Office</tag>
+      <tag>Coding</tag>
+    </tags>
+  </laptop>
+  <laptop id="sample_5">
+    <name>Lenovo ThinkPad E14</name>
+    <brand>Lenovo</brand>
+    <price>52000</price>
+    <cpuBrand>Intel</cpuBrand>
+    <cpuSeries>i5</cpuSeries>
+    <cpuModel>i5-13450HX</cpuModel>
+    <gpuType>Integrated</gpuType>
+    <gpuModel>Intel Iris Xe</gpuModel>
+    <ram>16</ram>
+    <storage>512</storage>
+    <displayType>IPS</displayType>
+    <resolution>1920x1080 (FHD)</resolution>
+    <refreshRate>60</refreshRate>
+    <screenSize>14</screenSize>
+    <battery>High</battery>
+    <build>Metal</build>
+    <weight>1.58</weight>
+    <os>Windows</os>
+    <aiReady>True</aiReady>
+    <ports>Thunderbolt</ports>
+    <connectivity>WiFi 6E</connectivity>
+    <tags>
+      <tag>Coding</tag>
+      <tag>Office</tag>
+      <tag>AI</tag>
+    </tags>
+  </laptop>
+  <laptop id="sample_6">
+    <name>HP ProBook 440 G10</name>
+    <brand>HP</brand>
+    <price>48000</price>
+    <cpuBrand>Intel</cpuBrand>
+    <cpuSeries>i5</cpuSeries>
+    <cpuModel>i5-13450HX</cpuModel>
+    <gpuType>Integrated</gpuType>
+    <gpuModel>Intel Iris Xe</gpuModel>
+    <ram>16</ram>
+    <storage>512</storage>
+    <displayType>IPS</displayType>
+    <resolution>1920x1080 (FHD)</resolution>
+    <refreshRate>60</refreshRate>
+    <screenSize>14</screenSize>
+    <battery>High</battery>
+    <build>Metal</build>
+    <weight>1.6</weight>
+    <os>Windows</os>
+    <aiReady>True</aiReady>
+    <ports>Thunderbolt</ports>
+    <connectivity>WiFi 6E</connectivity>
+    <tags>
+      <tag>Coding</tag>
+      <tag>Office</tag>
+      <tag>AI</tag>
+    </tags>
+  </laptop>
+  <laptop id="sample_7">
+    <name>HP Victus 15</name>
+    <brand>HP</brand>
+    <price>56000</price>
+    <cpuBrand>Intel</cpuBrand>
+    <cpuSeries>i5</cpuSeries>
+    <cpuModel>i5-13450HX</cpuModel>
+    <gpuType>Dedicated</gpuType>
+    <gpuModel>RTX 3050</gpuModel>
+    <ram>16</ram>
+    <storage>512</storage>
+    <displayType>IPS</displayType>
+    <resolution>1920x1080 (FHD)</resolution>
+    <refreshRate>144</refreshRate>
+    <screenSize>15.6</screenSize>
+    <battery>Medium</battery>
+    <build>Plastic</build>
+    <weight>2.37</weight>
+    <os>Windows</os>
+    <aiReady>False</aiReady>
+    <ports>USB-C</ports>
+    <connectivity>WiFi 6</connectivity>
+    <tags>
+      <tag>Gaming</tag>
+      <tag>Editing</tag>
+    </tags>
+  </laptop>
+  <laptop id="sample_8">
+    <name>Lenovo LOQ 15</name>
+    <brand>Lenovo</brand>
+    <price>64000</price>
+    <cpuBrand>Intel</cpuBrand>
+    <cpuSeries>i5</cpuSeries>
+    <cpuModel>i5-13450HX</cpuModel>
+    <gpuType>Dedicated</gpuType>
+    <gpuModel>RTX 4050</gpuModel>
+    <ram>16</ram>
+    <storage>512</storage>
+    <displayType>IPS</displayType>
+    <resolution>1920x1080 (FHD)</resolution>
+    <refreshRate>144</refreshRate>
+    <screenSize>15.6</screenSize>
+    <battery>Medium</battery>
+    <build>Plastic</build>
+    <weight>2.4</weight>
+    <os>Windows</os>
+    <aiReady>False</aiReady>
+    <ports>USB-C</ports>
+    <connectivity>WiFi 6</connectivity>
+    <tags>
+      <tag>Gaming</tag>
+      <tag>Editing</tag>
+    </tags>
+  </laptop>
+  <laptop id="sample_9">
+    <name>ASUS TUF A15</name>
+    <brand>ASUS</brand>
+    <price>68000</price>
+    <cpuBrand>Ryzen</cpuBrand>
+    <cpuSeries>R7</cpuSeries>
+    <cpuModel>Ryzen 7 7840HS</cpuModel>
+    <gpuType>Dedicated</gpuType>
+    <gpuModel>RTX 4060</gpuModel>
+    <ram>16</ram>
+    <storage>512</storage>
+    <displayType>IPS</displayType>
+    <resolution>1920x1080 (FHD)</resolution>
+    <refreshRate>144</refreshRate>
+    <screenSize>15.6</screenSize>
+    <battery>Medium</battery>
+    <build>Metal</build>
+    <weight>2.2</weight>
+    <os>Windows</os>
+    <aiReady>False</aiReady>
+    <ports>USB-C</ports>
+    <connectivity>WiFi 6</connectivity>
+    <tags>
+      <tag>Gaming</tag>
+      <tag>Editing</tag>
+    </tags>
+  </laptop>
+  <laptop id="sample_10">
+    <name>Lenovo Legion 5</name>
+    <brand>Lenovo</brand>
+    <price>79000</price>
+    <cpuBrand>Ryzen</cpuBrand>
+    <cpuSeries>R7</cpuSeries>
+    <cpuModel>Ryzen 7 7840HS</cpuModel>
+    <gpuType>Dedicated</gpuType>
+    <gpuModel>RTX 4060</gpuModel>
+    <ram>16</ram>
+    <storage>1024</storage>
+    <displayType>IPS</displayType>
+    <resolution>1920x1080 (FHD)</resolution>
+    <refreshRate>165</refreshRate>
+    <screenSize>15.6</screenSize>
+    <battery>Low</battery>
+    <build>Metal</build>
+    <weight>2.5</weight>
+    <os>Windows</os>
+    <aiReady>False</aiReady>
+    <ports>Thunderbolt</ports>
+    <connectivity>WiFi 6E</connectivity>
+    <tags>
+      <tag>Gaming</tag>
+    </tags>
+  </laptop>
+  <laptop id="sample_11">
+    <name>Dell XPS 15</name>
+    <brand>Dell</brand>
+    <price>95000</price>
+    <cpuBrand>Intel</cpuBrand>
+    <cpuSeries>i7</cpuSeries>
+    <cpuModel>i7-13700H</cpuModel>
+    <gpuType>Dedicated</gpuType>
+    <gpuModel>RTX 4060</gpuModel>
+    <ram>32</ram>
+    <storage>1024</storage>
+    <displayType>OLED</displayType>
+    <resolution>2560x1440 (2K)</resolution>
+    <refreshRate>120</refreshRate>
+    <screenSize>15.6</screenSize>
+    <battery>Medium</battery>
+    <build>Metal</build>
+    <weight>1.86</weight>
+    <os>Windows</os>
+    <aiReady>True</aiReady>
+    <ports>Thunderbolt</ports>
+    <connectivity>WiFi 6E</connectivity>
+    <tags>
+      <tag>Editing</tag>
+      <tag>AI</tag>
+      <tag>Coding</tag>
+    </tags>
+  </laptop>
+  <laptop id="sample_12">
+    <name>Lenovo IdeaPad Slim 5</name>
+    <brand>Lenovo</brand>
+    <price>44000</price>
+    <cpuBrand>Ryzen</cpuBrand>
+    <cpuSeries>R5</cpuSeries>
+    <cpuModel>Ryzen 5 7535U</cpuModel>
+    <gpuType>Integrated</gpuType>
+    <gpuModel>AMD Radeon</gpuModel>
+    <ram>16</ram>
+    <storage>512</storage>
+    <displayType>IPS</displayType>
+    <resolution>1920x1080 (FHD)</resolution>
+    <refreshRate>60</refreshRate>
+    <screenSize>14</screenSize>
+    <battery>High</battery>
+    <build>Metal</build>
+    <weight>1.46</weight>
+    <os>Windows</os>
+    <aiReady>True</aiReady>
+    <ports>USB-C</ports>
+    <connectivity>WiFi 6E</connectivity>
+    <tags>
+      <tag>Study</tag>
+      <tag>Coding</tag>
+      <tag>AI</tag>
+      <tag>Office</tag>
+    </tags>
+  </laptop>
+</laptops>
